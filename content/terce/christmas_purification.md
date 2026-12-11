@@ -16,84 +16,62 @@ Assim como o sol começa a difundir calor sobre a terra a esta hora, é apropria
 
 ### **Hino**
 
-Autor da graça, doce Salvador meu, Lembrai‑Vos que a Vossa carne divina Veio da Virgem imaculada, Feita semelhante ao nosso frágil corpo.
-
-Ó Maria, Mãe de toda a graça, Mãe de misericórdia para o nosso povo, Protege‑nos agora do poder de Satanás E acolhe‑nos na hora da morte.
-
-Glória seja a Ti, ó Senhor, Filho da Virgem, adorado por todos; E igual louvor eternamente receba O Pai e o Paráclito. Amém.
+Lembrai-vos, Autor da Salvação,<br> Que outrora nascendo<br> De Virgem sem mácula,<br> A nossa natureza assumistes.
+Maria, Mãe da graça,<br> Mãe de misericórdia,<br> Defendei-nos do inimigo,<br> E acolhei-nos na hora da morte.
+Glória a Vós, Senhor,<br> Que duma Virgem nascestes<br> Glória ao Pai e ao Espírito Santo,<br> Por todos os séculos dos séculos. Amém.
 
 ### **Salmo 122 — Oração na aflição com confiança em Deus**
 
-Para Vós levanto os meus olhos, Vós que habitais nos céus.
+Para Vós levantei meus olhos * Vós que habitais nos céus.
+Qual os olhos dos servos, * se cravam nas mãos dos seus senhores,
+Qual os olhos da serva se fixam nas mãos da sua senhora: * assim para o Senhor, nosso Deus, se voltam nossos olhos, até que Ele de nós tenha piedade.
+Tende misericórdia de nós Senhor, tende misericórdia de nós! * pois estamos cheios de desprezos.
+Porque saturada está a nossa alma: * de ser objecto de opróbrio para os ricos e para os soberbos, de desprezo.
+Glória ao Pai, etc.
 
-Assim como os olhos dos servos estão fixos nas mãos dos seus senhores, e os olhos da serva nas mãos da sua senhora, assim os nossos olhos estão fixos no Senhor, nosso Deus, até que tenha misericórdia de nós.
-
-Tende misericórdia de nós, Senhor, tende misericórdia, pois estamos saturados de desprezo.
-
-A nossa alma está cheia do escárnio dos soberbos e do desprezo dos orgulhosos.
-
-Glória ao Pai, e ao Filho, e ao Espírito Santo…
 
 ### **Salmo 123 — A Igreja dá glória a Deus pela sua libertação**
 
-Se o Senhor não estivesse ao nosso lado — diga agora Israel — se o Senhor não estivesse ao nosso lado, quando os homens se levantaram contra nós, ter‑nos‑iam talvez devorado vivos.
+Se o Senhor não houvesse estado entre nós, diga-o agora Israel: * se o Senhor não houvesse estado entre nós.
+Quando os homens, contra nós se levantavam, * decerto nos teriam devorado vivos.
+Quando, contra nós, em ira se abrasaram, * poderiam as águas ter-nos engolido.
+A nossa alma atravessou a torrente: * mas, em água insuperável, teria podido mergulhar.
+Bendito o Senhor, * que nos não deu em presa aos dentes deles.
+Livrou-se a nossa alma, qual pássaro * do laço dos caçadores.
+Quebrou-se o laço, * e nós ficamos livres.
+O nosso socorro está no nome do Senhor, * que fez o céu e a terra.
+Glória ao Pai, etc.
 
-Quando se enfureceram contra nós, as águas ter‑nos‑iam submergido; a nossa alma teria passado pelo torrente, por águas insuportáveis.
-
-Bendito seja o Senhor, que não nos entregou como presa aos seus dentes.
-
-A nossa alma escapou como um pássaro do laço do caçador; o laço quebrou‑se e nós fomos libertados.
-
-O nosso auxílio está no Nome do Senhor, que fez o céu e a terra.
-
-Glória ao Pai, e ao Filho, e ao Espírito Santo…
 
 ### **Salmo 124 — Os justos estão sempre sob a proteção de Deus**
 
-Os que confiam no Senhor são como o monte Sião: não vacila, permanece para sempre.
+Os que no Senhor confiam, são como a montanha de Sião: * não vacilará jamais o que habita em Jerusalém.
+A esta, montes a rodeiam; * e o Senhor está em volta do seu povo, desde agora e para sempre.
+Porque não deixará sempre o Senhor a vara dos pecadores sobre a herança dos justos: * não vão os justos estender as mãos à iniquidade.
+Fazei bem, Senhor, aos que são bons * e àqueles cujo coração é recto.
+Quanto àqueles que se descaminham por vias tortuosas, o Senhor os levará com os que cometem a iniquidade. Reine a paz sobre Israel.
+Glória ao Pai, etc.
 
-Assim como os montes cercam Jerusalém, assim o Senhor cerca o Seu povo desde agora e para sempre.
-
-O cetro dos pecadores não permanecerá sobre a herança dos justos, para que os justos não estendam a mão para a iniquidade.
-
-Fazei bem, Senhor, aos bons e aos retos de coração.
-
-Mas os que se desviam para caminhos tortuosos, o Senhor os conduzirá com os malfeitores. Paz sobre Israel.
-
-Glória ao Pai, e ao Filho, e ao Espírito Santo…
 
 ### **Antífona**
 
-**Ant.** Alegra‑te, ó Virgem Maria, pois só tu destruíste todas as heresias em todo o mundo.
+**Ant.** Virgem Maria, alegrai-vos: só Vós tendes destruido, em todo o mundo, todas as heresias.
 
-### **Pequeno Capítulo — Eclesiástico 24**
+### Versículos
 
-Assim fui estabelecida em Sião, e na cidade santa encontrei repouso; em Jerusalém está o meu poder.
+**V.** Rogai por nós, santa mãe de Deus. **R.**  Para que sejamos dignos das promessas de Cristo.
 
-**R.** Graças a Deus.
+**V.** Senhor, ouvi a minha oração. **R.** E o meu clamor chegue até Vós.
 
-**V.** Santa Maria, Mãe de Cristo, _ouvi os vossos servos que Vos imploram._ **R.** Santa Maria, Mãe de Cristo, _ouvi os vossos servos que Vos imploram._
+### **Oração**
 
-**V.** Trazei‑nos do céu o perdão que alcançais. **R.** Ouvi os vossos servos que Vos imploram.
-
-**V.** Glória ao Pai, e ao Filho, e ao Espírito Santo. **R.** Santa Maria, Mãe de Cristo, _ouvi os vossos servos que Vos imploram._
-
-### **Versículo**
-
-**V.** Rogai por nós, ó Santa Mãe de Deus. **R.** Para que sejamos dignos das promessas de Cristo.
-
-**V.** Senhor, ouvi a minha oração. **R.** E chegue a Vós o meu clamor.
-
-### **Oração (varia conforme o tempo litúrgico)**
-
-**Oremos**  
-Ó Deus, que pela fecunda virgindade da Bem‑Aventurada Maria concedestes à humanidade o prémio da salvação eterna, concedei, Vos suplicamos, que sintamos a intercessão que ela faz por nós, por quem fomos tornados dignos de receber o Autor da Vida, Jesus Cristo, nosso Senhor, Vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus por todos os séculos dos séculos.  
+Ó Deus que ao género humano concedestes o prémio da Salvação eterna pela Virgindade fecunda de Maria: dignai-vos, nós vos rogamos, que, em nosso favor experimentemos a intercessão de Aquela, pela qual merecemos receber o Autor da vida; Jesus Cristo, Nosso Senhor, vosso Filho, o qual vive e reina convosco na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.
 **R:** Ámen.
 
 ## **Conclusão**
 
 **V.** Senhor, ouvi a minha oração. **R.** E chegue a Vós o meu clamor.
 
-**R.** Graças a Deus.
+**V.** Bemdígamos ao Senhor. **R.** Demos graças a Deus.
 
 **V.** Ave Maria, cheia de graça, o Senhor é convosco. **R.** Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus.

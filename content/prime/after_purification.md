@@ -14,130 +14,74 @@ A Primeira Hora, chamada **Prime**, é recitada ao nascer do sol, consagrando a 
 
 **V.** Glória ao Pai, e ao Filho, e ao Espírito Santo. **R.** Assim como era no princípio, agora e sempre e por todos os séculos dos séculos. Amém. {{include:response}}
 
-### **Salmo 119 (Primeira Secção)**
+### **Hino**
 
-Bem‑aventurados os que são íntegros no seu caminho e que andam na lei do Senhor.
+Lembrai-vos Autor da Salvação<br> Que outrora nascendo<br> Da Virgem sem mácula<br> A nossa natureza assumistes.
+Maria, Mãe da graça,<br> Mãe de misericórdia,<br> Defendei-nos do inimigo<br> E acolhei-nos na hora da morte.
+Glória a Vós, Senhor,<br> Que duma Virgem nascestes,<br> Glória ao Pai e ao Espírito Santo<br> Por todos os séculos dos séculos. Assim seja.
 
-Bem‑aventurados os que guardam os Seus testemunhos e O procuram de todo o coração.
+### **Salmo 119**
 
-Não praticam a iniquidade; andam nos Seus caminhos.
+Ao Senhor clamei na minha tribulação; * e Ele ouviu-me.
+Senhor, livrai a minha alma dos lábios iníquos, * e da língua perversa.
+Que te será dado, ou que fruto alcançarás * com a tua língua enganadora?
+Setas agudas do poderoso, * com carvões devoradores.
+Ai de mim! Prolongou-se o meu exílio: habitei com os moradores de Cedar * por muito tempo esteve a minha alma exilada.
+Com quem odiava a paz, era eu pacífico; * quando lhes falava, impugnavam, sem motivo, as minhas palavras.
+Glória ao Pai, etc.
 
-Vós ordenastes que os Vossos preceitos fossem observados diligentemente.
-
-Oxalá os meus caminhos sejam firmes na observância dos Vossos estatutos.
-
-Então não serei confundido, quando considerar todos os Vossos mandamentos.
-
-Louvar‑Vos‑ei com coração sincero, quando aprender os Vossos justos juízos.
-
-Guardarei os Vossos estatutos; não me abandoneis totalmente.
 
 ### **Salmo 120**
 
-Para o Senhor levanto os meus olhos, que habita nos céus.
+Os meus olhos levantei aos montes, * donde me virá socorro.
+O meu socorro vem do Senhor, * que fez o céu e a terra.
+Que Ele não permita que o teu pé vacile: * ou que dormite aquele que te guarda.
+Eis que não dormitará nem dormirá, * aquele que guarda Israel.
+O Senhor guarda-te, o Senhor é a tua protecção * e está à tua direita.
+De dia, o sol não te queimará, * nem a lua durante a noite.
+O Senhor livra-te de todo o mal: * que o Senhor guarde a tua alma.
+Guarde o Senhor a tua entrada e a tua saída: * desde este momento até à eternidade.
+Glória ao Pai, etc.
 
-Assim como os olhos dos servos estão fixos nas mãos dos seus senhores, e os olhos da serva nas mãos da sua senhora, assim os nossos olhos estão fixos no Senhor, nosso Deus, até que tenha misericórdia de nós.
-
-Tende misericórdia de nós, Senhor, tende misericórdia, pois estamos saturados de desprezo.
-
-A nossa alma está cheia do escárnio dos soberbos e do desprezo dos orgulhosos.
 
 ### **Salmo 121**
 
-Alegrei‑me quando me disseram: “Iremos à casa do Senhor.”
+Alegrei-me naquilo que me disseram: * nós iremos à casa do Senhor.
+Os nossos pés se detiveram, * nas tuas portas, ó Jerusalém.
+Jerusalém, que é edificada qual uma cidade: * cujas partes formam um todo.
+Porque é lá que subiram as tribus, as tribus do Senhor: * para louvar, segundo o preceito dado a Israel, o nome do Senhor.
+Lá se estabeleceram os tronos da justiça, * os tronos da casa de David.
+Rogai a graça da paz para Jerusalém: * e os que te amam, ó cidade santa, permaneçam na abundância.
+Exista a paz nas tuas fortalezas: * e a abundância nas tuas torres.
+Por causa de meus irmãos e de meus vizinhos, * roguei a paz para ti.
+Por amor da casa do Senhor, nosso Deus, * busquei para ti o que é bom.
+Glória ao Pai, etc.
 
-Os nossos pés já se detêm dentro das tuas portas, ó Jerusalém.
+## Antífona
 
-Jerusalém, edificada como cidade compacta, para onde sobem as tribos, as tribos do Senhor, segundo o testemunho dado a Israel, para louvar o Nome do Senhor.
-
-Ali estão colocados os tronos do juízo, os tronos da casa de David.
-
-Rogai pela paz de Jerusalém: “Prosperem aqueles que te amam.”
-
-Haja paz dentro das tuas muralhas, prosperidade nos teus palácios.
-
-Por amor dos meus irmãos e amigos, direi: “Haja paz em ti.”
-
-Por amor da casa do Senhor, nosso Deus, procurarei o teu bem.
+Permiti-me, Virgem sagrada, que vos louve: contra os vossos inimigos dai-me fortaleza.
 
 ### **Pequeno Capítulo — Eclesiástico 24**
 
-Como videira, exalei perfume de suavidade, e as minhas flores são frutos de honra e riqueza.
+Desde o princípio e antes dos séculos fui criada e permanecerei na Eternidade, e em sua presença, no santuário, cumpri o meu ministério.
+**R.** Demos graças a Deus.
 
-**R.** Graças a Deus.
+### Responsório
 
-### **Hino**
+(1) Quando se reza em coro, o Versiculário começa a 1.ª parte do Responsório «Post partum...» e os outros repetem-na; depois, diz o **V.** «Dei Genitrix» e os outros repetem as últimas palavras da primeira parte. O Versiculário diz «Gloria Patri» e os outros repetem toda a primeira parte do Responsório. O Versiculário diz o **V.** seguinte e todos respondem; o que preside diz o **V.**. «Domine exaudi...» e a Oração. Isto mesmo se observa nas outras Horas: Tércia, Sexta e Noa.
 
-Ó Rainha gloriosa, sentada na luz, sublime acima da altura estrelada, nos teus braços repousou o teu Criador, um Menino ao teu peito sagrado.
+**R.** Depois do parto, ó Virgem, * inviolada permanecestes.
+**V.** Mãe de Deus, intercedei por nós. **R.** Inviolada permanecestes.
+**V.** Glória ao Pai, ao Filho e ao Espírito Santo. **R.** Depois do parto, etc.
+**V.** Bendita sois Vós entre as mulheres. **R.** E bendito o fruto do vosso ventre.
+**V.** Senhor, ouvi a minha oração. **R.** E o meu clamor chegue até Vós.
 
-Pelo doce Fruto do teu ventre mudaste o destino da infeliz Eva; por ti se abre às almas contritas a porta da sua pátria celeste.
+### Oração
 
-Tu és o portal do grande Rei, ornado de pérolas e pedras vivas; vinde, povos resgatados, cantar a vida divina que foi dada por ela.
+Senhor, infundi, vos suplicamos, a vossa graça em nossas almas; para que nós, que pela anunciação do Anjo, conhecemos a Incarnação de Cristo, vosso Filho, por sua Paixão e Cruz, sejamos conduzidos à glória da Ressurreição. Pelo mesmo Jesus Cristo Nosso Senhor, o qual vive e reina convosco na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amén.
 
-Ó Maria, Mãe de toda a graça, Mãe de misericórdia para o nosso povo, protege‑nos agora do poder de Satanás e acolhe‑nos na hora da morte.
+### Conclusão
 
-Glória seja a Ti, ó Senhor, Filho da Virgem, adorado por todos; e igual louvor eternamente receba o Pai e o Paráclito. Amém.
-
-### **Versículo**
-
-**V.** Deus escolheu‑a e preferiu‑a. **R.** E fá‑la habitar no Seu tabernáculo.
-
-### **Cântico dos Três Jovens (Daniel 3, 56–88)**
-
-(Beneditus: “Bendizei o Senhor”)
-
-Ó todas as obras do Senhor, bendizei o Senhor; louvai‑O e exaltai‑O para sempre.
-
-Anjos do Senhor, bendizei o Senhor; céus, bendizei o Senhor.
-
-Águas que estais sobre os céus, bendizei o Senhor; todas as potências do Senhor, bendizei o Senhor.
-
-Sol e lua, bendizei o Senhor; estrelas do céu, bendizei o Senhor.
-
-Chuvas e orvalhos, bendizei o Senhor; ventos de Deus, bendizei o Senhor.
-
-Fogo e calor, bendizei o Senhor; frio e calor, bendizei o Senhor.
-
-Orvalhos e geadas, bendizei o Senhor; gelos e neves, bendizei o Senhor.
-
-Noites e dias, bendizei o Senhor; luz e trevas, bendizei o Senhor.
-
-Relâmpagos e nuvens, bendizei o Senhor.
-
-Que a terra bendiga o Senhor; louve‑O e exalte‑O para sempre.
-
-Montes e colinas, bendizei o Senhor; todas as coisas que germinam na terra, bendizei o Senhor.
-
-Fontes, bendizei o Senhor; mares e rios, bendizei o Senhor.
-
-Peixes e tudo o que se move nas águas, bendizei o Senhor; aves do céu, bendizei o Senhor.
-
-Animais e gado, bendizei o Senhor; filhos dos homens, bendizei o Senhor.
-
-Israel, bendizei o Senhor; louvai‑O e exaltai‑O para sempre.
-
-Sacerdotes do Senhor, bendizei o Senhor; servos do Senhor, bendizei o Senhor.
-
-Espíritos e almas dos justos, bendizei o Senhor; santos e humildes de coração, bendizei o Senhor.
-
-Ananias, Azarias e Misael, bendizei o Senhor; louvai‑O e exaltai‑O para sempre.
-
-(Todos se inclinam) Bendigamos o Pai e o Filho com o Espírito Santo; louvemo‑O e exaltemo‑O para sempre.
-
-Bendito sois, Senhor, no firmamento do céu, digno de louvor e de glória para sempre.
-
-(Não se diz Glória ao Pai aqui.)
-
-### **Antífona da Prime**
-
-**Ant.** Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre.
-
-### **Pai‑Nosso**
-
-Pai nosso, que estais nos céus… **V.** E não nos deixeis cair em tentação. **R.** Mas livrai‑nos do mal. Amém.
-
-### **Oração Final da Prime**
-
-Derramai, suplicamos, Senhor, a Vossa graça nos nossos corações, para que nós, a quem a Encarnação do Vosso Filho foi anunciada pelo anjo, sejamos conduzidos, pela Sua Paixão e Cruz, à glória da Ressurreição. Por Jesus Cristo, nosso Senhor.
-
-**R.** Amém.
+**V.** Senhor, ouvi a minha oração. **R.** E o meu clamor chegue até Vós.
+**V.** Louvemos ao Senhor. **R.** Demos graças a Deus.
+**V.** Ave Maria, etc. **R.** Bendita sois Vós, etc.

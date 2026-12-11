@@ -176,6 +176,7 @@ function boundaries(year) {
 
 }
 
+
 function getLittleOfficeSeason(timestamp) {
 
     const date = new Date(timestamp);
@@ -187,7 +188,11 @@ function getLittleOfficeSeason(timestamp) {
             ? date.getFullYear()
             : date.getFullYear() - 1;
 
+    // Ciclo solar: Advento, Natal e Purificação
     const b = boundaries(cycleYear);
+
+    // Ciclo móvel: Septuagésima, Páscoa e Trindade
+    const movable = boundaries(date.getFullYear());
 
     let solar_cycle;
 
@@ -205,10 +210,10 @@ function getLittleOfficeSeason(timestamp) {
     }
 
     const easter =
-        (date >= b.easter && date < b.trinity);
+        (date >= movable.easter && date < movable.trinity);
 
     const alleluia =
-        !(date >= b.septuagesima && date < b.easter);
+        !(date >= movable.septuagesima && date < movable.easter);
 
     return {
         solar_cycle,

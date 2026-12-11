@@ -14,92 +14,83 @@ A **Nona Hora** (15h) é santificada por ser a hora em que Nosso Senhor morreu n
 
 ### **Hino**
 
-Autor da graça, doce Salvador meu, Lembrai‑Vos que a Vossa carne divina Veio da Virgem imaculada, Feita semelhante ao nosso frágil corpo.
+Lembrai-vos, Autor da Salvação,<br> Que outrora, nascendo<br> De virgem sem mácula,<br> A nossa natureza assumistes.
 
-Ó Maria, Mãe de toda a graça, Mãe de misericórdia para o nosso povo, Protege‑nos agora do poder de Satanás E acolhe‑nos na hora da morte.
+Maria, Mãe de graça,<br> Mãe de Misericórdia,<br> Defendei-nos do inimigo,<br> E acolhei-nos na hora da morte.
 
-Glória seja a Ti, ó Senhor, Filho da Virgem, adorado por todos; E igual louvor eternamente receba O Pai e o Paráclito. Amém.
+Glória a Vós, Senhor,<br> Que duma Virgem nascestes, glória ao Pai e ao Espírito Santo. Por todos os séculos dos séculos. Amén.
 
-### **Salmo 128 — O temor de Deus é caminho de felicidade**
+### **Salmo 128**
 
-Felizes todos os que temem o Senhor e andam nos Seus caminhos.
+Muitas vezes me atacaram desde a minha juventude: * diga-o agora Israel.
+Muitas vezes me atacaram desde a minha juventude: * mas não prevaleceram contra mim.
+Sobre o meu dorso trabalharam os pecadores: * prolongaram a sua iniquidade.
+O Senhor é justo, cortou as cervizes dos pecadores.
+Sejam confundidos e retrocedam * todos os que odeiam Sião.
+Sejam como o feno dos telhados: * que antes de ser arrancado secou.
+Do qual não encheu a mão o que ceifa: * nem o seio o que junta os feixes.
+E não disseram os que passavam: A bênção do Senhor seja sobre vós: * nós vos bendizemos em nome do Senhor.
+Glória ao Pai, etc.
 
-Comerás do trabalho das tuas mãos; feliz serás e tudo te correrá bem.
-
-A tua esposa será como videira fecunda nas paredes da tua casa;
-
-Os teus filhos como rebentos de oliveira ao redor da tua mesa.
-
-Assim será abençoado o homem que teme o Senhor.
-
-O Senhor te abençoe desde Sião, para que vejas a prosperidade de Jerusalém todos os dias da tua vida.
-
-E vejas os filhos dos teus filhos. Paz sobre Israel.
-
-Glória ao Pai, e ao Filho, e ao Espírito Santo…
 
 ### **Salmo 129 — Oração humilde e confiante**
 
-Das profundezas clamo a Vós, Senhor; Senhor, ouvi a minha voz.
+Do fundo dos abismos a Vós clamei, Senhor: * Senhor ouvi a minha voz.
+Prestai atentos os ouvidos, * ao brado da minha deprecação.
+Se as nossas iniquidades examinardes, Senhor: * Senhor, quem subsistirá?
+Mas ao pé de Vós está a misericórdia: * e por causa da vossa lei, eu esperei em Vós, Senhor.
+Confia a minha alma na sua palavra: * a minha alma esperou no Senhor.
+Da vigília da manhã até à noite, * espere Israel no Senhor.
+Porque a misericórdia reside no Senhor: * e nele encontramos copiosa redenção.
+Ele próprio redimirá Israel, * de todas as iniquidades.
+Glória ao Pai, etc.
 
-Estejam os Vossos ouvidos atentos à voz da minha súplica.
-
-Se considerardes as nossas faltas, Senhor, quem poderá subsistir?
-
-Mas em Vós está o perdão, para que sejais temido.
-
-Espero no Senhor; a minha alma espera na Sua palavra.
-
-A minha alma espera pelo Senhor mais do que o vigia pela aurora.
-
-Mais do que o vigia pela aurora, espere Israel no Senhor.
-
-Porque no Senhor está a misericórdia e n’Ele abundante redenção.
-
-Ele próprio redimirá Israel de todas as suas iniquidades.
-
-Glória ao Pai, e ao Filho, e ao Espírito Santo…
 
 ### **Salmo 130 — Humildade diante de Deus**
 
-Senhor, o meu coração não é soberbo, nem os meus olhos altivos.
+Não se ensoberbeceu, Senhor, meu coração, * nem os olhos meus se levantaram arrogantes.
+Nem tão pouco procurei grandes coisas, * nem o que excede a minha capacidade.
+Se eu não tivesse humildes sentimentos * e se, ao contrário, a minha alma se tivesse ensoberbecido.
+Tal qual uma criança desleitada, * assim seja tratada a minha alma.
+Espere Israel no Senhor, * desde agora e para sempre.
+Glória ao Pai, etc.
 
-Não ando atrás de grandezas nem de coisas superiores a mim.
-
-Antes, mantive a minha alma em paz e silêncio; como criança desmamada ao colo da mãe, assim está a minha alma.
-
-Espere Israel no Senhor desde agora e para sempre.
-
-Glória ao Pai, e ao Filho, e ao Espírito Santo…
 
 ### **Antífona**
 
-**Ant.** Bendita és tu, Virgem Maria, que trouxeste no teu seio o Criador do mundo; deste à luz Aquele que te criou e permaneces Virgem para sempre.
+**Ant.** Ó Santa e Imaculada Virgem Mãe, gloriosa Rainha do mundo, intercedei por nós junto do Senhor.
 
 ### **Pequeno Capítulo — Eclesiástico 24**
 
-Como cedro no Líbano me elevei, e como cipreste no monte Sião.
+Exaltada sou qual o cedro do Líbano, e qual cipreste do monte Sião: exaltada qual a palmeira de Cades e as rosas de Jericó.
 
-**R.** Graças a Deus.
+**R.** Demos graças a Deus.
 
 ### **Versículos**
 
-**V.** Rogai por nós, ó Santa Mãe de Deus. **R.** Para que sejamos dignos das promessas de Cristo.
+**V.** Deus a elegeu * e de ante-mão a elegeu. **R.** Deus a elegeu * e de ante-mão a elegeu.
 
-**V.** Deus escolheu‑a e preferiu‑a. **R.** E fá‑la habitar no Seu tabernáculo.
 
-**V.** Senhor, ouvi a minha oração. **R.** E chegue a Vós o meu clamor.
+**V.** E a fez habitar no seu tabernáculo. **R.** E de ante-mão a elegeu.
+
+**V.** Glória ao Pai, ao Filho e ao Espírito Santo. **R.** Deus a elegeu e de ante-mão a elegeu.
+
+***V.** Santa Mãe de Deus, sempre Virgem Maria. **R.** Intercedei por nós junto do Senhor.
+
+**V.** Senhor, ouvi a minha oração. **R.** E o meu clamor chegue até Vós.
 
 ### **Oração**
 
-Concedei, Senhor, aos Vossos servos, que gozem sempre de saúde de alma e corpo; e que, pela intercessão da Bem‑aventurada Maria, sempre Virgem, sejamos libertos das tristezas presentes e alcancemos a eterna alegria. Por Cristo, nosso Senhor.
+Os nossos crimes esquecei, Senhor, nós vos rogamos, afim de sermos salvos pela intercessão da Virgem, Mãe de Vosso Filho, já que por nossas acções, não podemos agradar-vos.
+
+Pelo mesmo Jesus Cristo, Senhor Nosso e Vosso Filho, que vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos.
 
 **R.** Amém.
 
 ### **Conclusão**
 
-**V.** Senhor, ouvi a minha oração. **R.** E chegue a Vós o meu clamor.
+**V.** Senhor, ouvi a minha oração. **R.** E o meu clamor chegue até Vós.
 
-**R.** Graças a Deus.
+**V.** Bemdígamos ao Senhor. **R.** Dêmos graças a Deus.
 
 **V.** Ave Maria, cheia de graça, o Senhor é convosco. **R.** Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus.
